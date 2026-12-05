@@ -66,6 +66,12 @@ section{padding:74px 0}
 .sec-h{font-size:clamp(28px,5vw,44px);font-weight:800;line-height:1.08;margin-bottom:14px;letter-spacing:-.01em}
 .sec-sub{color:var(--ink2);max-width:640px;font-size:16.5px}
 .center{text-align:center;margin:0 auto}
+/* chi siamo */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:36px auto 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--rad);padding:24px 18px;text-align:center}
+.stat b{display:block;font-family:'Poppins',sans-serif;font-size:32px;font-weight:800;color:var(--neon);line-height:1}
+.stat span{display:block;margin-top:8px;color:var(--ink2);font-size:13.5px}
+@media(max-width:620px){.stats{grid-template-columns:1fr;max-width:340px}}
 /* storia */
 .storia{background:linear-gradient(180deg,#1a0e18,#140a13)}
 .storia .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
