@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Stuzzico · Scegli il tuo sito</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#fff7ea; --panel:#ffffff; --ink:#2c2016; --muted:#796a57;
+ --red:#e0352b; --red2:#c22a21; --yellow:#f4b81e; --orange:#e8732a;
+ --green:#3c8c2a; --line:#efe2cb; --shadow:0 16px 40px rgba(72,46,20,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Nunito',system-ui,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-text-size-adjust:100%;font-weight:600}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.disp{font-family:'Baloo 2','Nunito',system-ui,sans-serif;font-weight:800;line-height:1.05}
+a{color:inherit}
+img{max-width:100%;display:block}
+.eyebrow{font-family:'Baloo 2';font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;color:var(--red)}
+.sec{padding:70px 0}
+.sec h2{font-size:clamp(1.9rem,4.5vw,2.9rem);margin:.15em 0 .45em}
+.lead{color:var(--muted);font-size:1.07rem;max-width:62ch;font-weight:600}
+.checker{height:14px;background:repeating-linear-gradient(90deg,var(--red) 0 16px,transparent 16px 32px),repeating-linear-gradient(90deg,transparent 0 16px,#fff 16px 32px);background-color:var(--red);opacity:.9}
+
+/* NAV */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,247,234,.94);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.brand .bn{font-family:'Baloo 2';font-weight:800;font-size:1.5rem;color:var(--red);line-height:.95}
+.brand small{display:block;font-family:'Nunito';font-weight:800;font-size:.56rem;letter-spacing:.18em;color:var(--orange);text-transform:uppercase}
+.navlinks{margin-left:auto;display:flex;gap:22px;align-items:center}
+.navlinks a{text-decoration:none;color:var(--ink);font-weight:800;font-size:.93rem}
+.navlinks a:hover{color:var(--red)}
+.navcta{display:inline-flex;align-items:center;gap:7px;background:var(--green);color:#fff !important;padding:10px 16px;border-radius:999px;font-weight:800;font-size:.9rem;text-decoration:none}
+.navcta:hover{filter:brightness(1.07)}
+@media(max-width:820px){.navlinks a:not(.navcta){display:none}}
+
+/* PILL */
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.82rem;padding:6px 13px;border-radius:999px;border:2px solid var(--line);background:#fff}
+.pill .dot{width:8px;height:8px;border-radius:50%}
+.dot.on{background:#3fae6a;box-shadow:0 0 0 4px rgba(63,174,106,.18)}
+.dot.off{background:#d6513f;box-shadow:0 0 0 4px rgba(214,81,63,.16)}
+
+/* HERO */
+.hero{background:linear-gradient(180deg,#fff7ea,#ffeccb)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;padding-top:54px;padding-bottom:62px}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.4rem);color:var(--ink)}
+.hero h1 .hl{color:var(--red)}
+.hero p.lead{margin:16px 0 26px;font-size:1.12rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1.02rem;transition:.14s}
+.btn-wa{background:#25d366;color:#07321b;box-shadow:0 10px 24px rgba(37,211,102,.33)}
+.btn-wa:hover{filter:brightness(1.05)}
+.btn-call{background:var(--red);color:#fff}
+.btn-call:hover{background:var(--red2)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:clamp(300px,44vh,430px);object-fit:cover;border-radius:22px;box-shadow:var(--shadow);border:5px solid #fff}
+.hero-badge{position:absolute;top:-16px;right:-8px;background:var(--red);color:#fff;width:96px;height:96px;border-radius:50%;display:grid;place-content:center;text-align:center;font-family:'Baloo 2';font-weight:800;font-size:.82rem;line-height:1.05;transform:rotate(-8deg);box-shadow:var(--shadow);border:3px solid #fff}
+.hero-badge b{font-size:1.5rem;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:26px;padding-top:36px}.hero-media{order:-1}}
+
+/* STRIP */
+.strip{background:var(--yellow)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;padding:16px 22px;text-align:center}
+.strip span{font-weight:800;font-size:.96rem;display:inline-flex;gap:8px;align-items:center;color:#5a3d12}
+
+/* STORIA */
+.storia{background:var(--panel)}
+.storia-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:40px;align-items:center}
+.storia img{width:100%;height:clamp(260px,38vw,360px);object-fit:cover;border-radius:18px;box-shadow:var(--shadow);border:5px solid #fff}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.chip{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:800;font-size:.86rem;display:inline-flex;gap:7px;align-items:center;color:var(--orange)}
+@media(max-width:820px){.storia-grid{grid-template-columns:1fr;gap:24px}.storia img{order:-1}}
+
+/* MENU */
+.menu-cats{display:grid;grid-template-columns:1fr 1fr;gap:30px 48px;margin-top:28px}
+.mcat h3{font-size:1.3rem;color:var(--red);display:flex;align-items:center;gap:9px;padding-bottom:9px;border-bottom:3px dotted var(--line);margin-bottom:12px}
+.mcat h3 .pz{margin-left:auto;font-family:'Nunito';font-weight:800;font-size:.6rem;letter-spacing:.1em;color:#fff;background:var(--orange);text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.mrow{display:flex;gap:10px;align-items:baseline;padding:6px 0}
+.mrow .nm{font-weight:800;color:var(--ink);white-space:nowrap}
+.mrow .ds{color:var(--muted);font-size:.82rem;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-3px);font-weight:600}
+.mrow .pr{font-family:'Baloo 2';font-weight:700;color:var(--red);white-space:nowrap}
+.mnote{margin-top:24px;background:var(--bg);border:2px dashed var(--line);border-radius:14px;padding:15px 18px;color:var(--muted);font-size:.92rem}
+.mnote b{color:var(--ink)}
+@media(max-width:760px){.menu-cats{grid-template-columns:1fr;gap:24px}}
+
+/* VEGANA */
+.vegana{background:#eef7e9}
+.veg-band{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.veg-ic{flex:0 0 auto;width:72px;height:72px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-content:center}
+.veg-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 26px;margin-top:18px}
+.veg-list div{font-weight:700;font-size:.92rem;color:var(--ink);padding-left:20px;position:relative}
+.veg-list div:before{content:"🌱";position:absolute;left:0}
+@media(max-width:700px){.veg-list{grid-template-columns:1fr}}
+
+/* ORDINA band */
+.ordina{background:var(--red);color:#fff}
+.ordina .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:52px 22px}
+.ordina h2{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem)}
+.ordina p{opacity:.95;margin-top:8px;font-size:1.05rem}
+.ord-box{background:#fff;color:var(--ink);border-radius:20px;padding:26px;box-shadow:var(--shadow);text-align:center}
+.ord-box .big{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#07321b;padding:15px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1.08rem}
+.ord-box .tel{display:block;margin-top:12px;color:var(--red);font-weight:800;text-decoration:none;font-size:1.2rem;font-family:'Baloo 2'}
+.ord-box small{color:var(--muted);display:block;margin-top:8px;font-size:.84rem}
+@media(max-width:820px){.ordina .wrap{grid-template-columns:1fr;gap:22px}}
+
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:26px}
+.gal figure{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;border:4px solid #fff}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 12px 9px;background:linear-gradient(transparent,rgba(30,20,10,.8));color:#fff;font-weight:800;font-size:.88rem}
+@media(max-width:720px){.gal{grid-template-columns:1fr 1fr;gap:10px}}
+
+/* REVIEWS */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.rev{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.rev .stars{color:var(--yellow);letter-spacing:1px;font-size:1rem}
+.rev p{margin:9px 0 12px;font-size:1rem;font-weight:700;line-height:1.4}
+.rev .who{font-weight:800;font-size:.85rem;color:var(--muted)}
+.rev-src{margin-top:16px;font-size:.8rem;color:var(--muted)}
+@media(max-width:820px){.revs{grid-template-columns:1fr}}
+
+/* DOVE */
+.dove-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:24px;align-items:stretch}
+.dove-pic img{width:100%;height:100%;min-height:280px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow);border:5px solid #fff}
+.info-card{background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+.info-row{display:flex;gap:12px;padding:12px 0;border-bottom:2px solid var(--line)}
+.info-row:last-child{border-bottom:0}
+.info-row .ic{color:var(--red);flex:0 0 auto;margin-top:2px}
+.info-row b{display:block}
+.info-row span{color:var(--muted);font-size:.93rem;font-weight:600}
+.mapbtn{display:inline-flex;align-items:center;gap:7px;margin-top:5px;color:var(--green);font-weight:800;text-decoration:none;font-size:.92rem}
+.closed{color:var(--red2);font-weight:800}
+@media(max-width:820px){.dove-grid{grid-template-columns:1fr}.dove-pic img{min-height:220px}}
+
+/* FOOTER */
+footer{background:#2c2016;color:#e6d8c2;padding:44px 0 28px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start}
+.socials{display:flex;gap:11px;margin-top:14px}
+.socials a{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.2);display:grid;place-content:center;color:#e6d8c2;text-decoration:none}
+.socials a:hover{background:rgba(255,255,255,.1);color:#fff}
+.fcontact a{color:#f5e9d2;text-decoration:none;font-weight:800;display:block;margin:5px 0}
+.disclaimer{grid-column:1 / -1;margin-top:24px;padding-top:18px;border-top:2px solid rgba(255,255,255,.14);font-size:.78rem;color:#b2a287;line-height:1.6}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr;gap:18px}}
+.flag{color:var(--red);font-style:italic;font-weight:800}
+
+body{background:linear-gradient(180deg,#fff7ea,#ffe6c4)}
+.ix-hero{text-align:center;padding:64px 22px 10px}
+.ix-hero .b2{display:inline-flex;align-items:center;gap:11px;font-family:'Baloo 2';font-weight:800;font-size:1.6rem;color:var(--red);margin-bottom:14px}
+.ix-hero h1{font-size:clamp(2.1rem,5vw,3.2rem)}
+.ix-hero p{color:var(--muted);max-width:58ch;margin:14px auto 0;font-size:1.06rem;font-weight:700}
+.pcards{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:860px;margin:36px auto 60px;padding:0 22px}
+.pcard{position:relative;background:var(--panel);border:2px solid var(--line);border-radius:22px;padding:30px 26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pcard.best{border:3px solid var(--red);transform:translateY(-6px)}
+.ribbon{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:999px}
+.pcard h3{font-size:1.8rem;color:var(--red)}
+.pcard .sub{color:var(--orange);font-weight:800;font-size:.92rem;margin:1px 0 12px}
+.pcard .desc{color:var(--muted);font-size:.96rem;font-weight:700;min-height:72px}
+.pcard ul{list-style:none;margin:16px 0 22px}
+.pcard li{padding:7px 0 7px 26px;position:relative;font-weight:700;font-size:.95rem;border-bottom:2px solid var(--line)}
+.pcard li:before{content:"🍕";position:absolute;left:0;font-size:.85rem}
+.pcard .open{margin-top:auto;text-align:center;background:var(--green);color:#fff;padding:14px;border-radius:999px;font-weight:800;text-decoration:none}
+.pcard.best .open{background:var(--red)}
+.ix-note{text-align:center;color:var(--muted);font-size:.82rem;max-width:70ch;margin:0 auto 50px;padding:0 22px;line-height:1.6;font-weight:600}
+@media(max-width:720px){.pcards{grid-template-columns:1fr;max-width:420px}.pcard.best{transform:none}}
+</style></head><body>
+<div class="ix-hero"><div class="b2"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+<path d="M32 6 L58 52 Q32 60 6 52 Z" fill="#F4B81E" stroke="#C85A1B" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M32 6 L58 52 Q32 60 6 52 Z" fill="none"/>
+<path d="M11 50 Q32 56 53 50 L50 44 Q32 49 14 44 Z" fill="#E0352B"/>
+<circle cx="26" cy="30" r="3.4" fill="#E0352B"/><circle cx="40" cy="27" r="3" fill="#E0352B"/>
+<circle cx="34" cy="40" r="3.2" fill="#E0352B"/><circle cx="22" cy="42" r="2.6" fill="#7BA500"/>
+<circle cx="43" cy="39" r="2.8" fill="#3C8C2A"/><circle cx="31" cy="21" r="2.4" fill="#3C8C2A"/>
+</svg> Stuzzico</div>
+<h1>Due proposte per il tuo sito</h1>
+<p>Ciao! Ecco due versioni di sito per la pizzeria — una essenziale e una completa. Guarda e scegli quella che ti piace.</p></div>
+<div class="pcards"><article class="pcard">
+<h3>Base</h3><p class="sub">Semplice e diretto</p><p class="desc">Una pagina con l'essenziale: pizza in vetrina, menù, pulsanti per ordinare e come arrivare.</p><ul><li>Presentazione + pizza</li><li>Selezione del menù con prezzi</li><li>Ordina su WhatsApp · Chiama</li><li>Consegna a domicilio in evidenza</li><li>Mappa, orari e contatti</li></ul>
+<a class="open" href="stuzzico-base.html">Apri anteprima →</a></article><article class="pcard best"><span class="ribbon">Consigliato</span>
+<h3>Completo</h3><p class="sub">Tutto quello che serve</p><p class="desc">Tutto il Base, più la storia, il menù ampio con la linea vegana, galleria e recensioni Google.</p><ul><li>Tutto il Base</li><li>Chi siamo (dal 1994, Ivan e Sandra)</li><li>Menù ampio + 30 proposte vegane</li><li>Galleria foto</li><li>Recensioni Google + social</li></ul>
+<a class="open" href="stuzzico-completo.html">Apri anteprima →</a></article></div>
+<p class="ix-note">Bozze di prova realizzate da Horace a scopo dimostrativo. Siti non ufficiali e non pubblicati dalla pizzeria. Foto dei clienti (Google) a scopo illustrativo; testi, prezzi, orari, recapiti, social e la foto dei titolari sono da confermare.</p>
+</body></html>
